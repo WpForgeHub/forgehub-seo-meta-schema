@@ -27,6 +27,14 @@ Lightweight SEO meta titles, descriptions, canonicals, OpenGraph, Twitter Cards,
 | Bulk SEO Meta Editor (Inline AJAX Save) | — | ✅ |
 | BYOK AI Meta Suggestions (OpenAI, Claude, Gemini — Free Model ID) | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub SEO Meta & Schema WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-seo-meta-schema` to `/wp-content/plugins/`.
